@@ -21,13 +21,11 @@ to help businesses develop better marketing strategies.
 
 ## 🛠️ Technologies Used
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Jupyter Notebook
+- Python. -> Core programming language
+- Pandas & Numpy -> Data manipulation and numerical computation
+- Matplotlib & Seaborn -> Exploratory data analysis and visualization
+- Scikit-learn -> Data preprocessing, PCA, and clustering
+- Jupyter Notebook -> Tool for Development and experimentation
 
 ## 🧠 Machine Learning Techniques
 
@@ -36,15 +34,15 @@ to help businesses develop better marketing strategies.
 - Feature Engineering
 - One-Hot Encoding
 - Feature Scaling
-- Principal Component Analysis (PCA)
+- Principal Component Analysis (PCA) -> Dimensionality Reduction
 - K-Means Clustering
 - Agglomerative Clustering
 
 ## 📊 Project Workflow
 
-1. Data Loading
+1. Data Loading 
 2. Data Cleaning
-3. Exploratory Data Analysis
+3. Exploratory Data Analysis(EDA)
 4. Feature Engineering
 5. Data Preprocessing
 6. Dimensionality Reduction
